@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "pdbtest": {
+      "commandName": "Project",
+      "commandLineArgs": "\"Z:\\XboxStuff\\Games\\Fight Night Champion (Jun 24, 2010)\\ebuildNewe\\fn5d.xenon.pdb\""
+    }
+  }
+}
